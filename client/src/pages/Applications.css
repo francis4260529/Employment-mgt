@@ -1,0 +1,93 @@
+.applications-page h1 {
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.no-applications {
+  text-align: center;
+  padding: 3rem;
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.no-applications p {
+  margin-bottom: 1.5rem;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.applications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.application-card {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.application-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.application-header h3 {
+  margin: 0;
+}
+
+.application-header h3 a {
+  color: #333;
+  text-decoration: none;
+}
+
+.application-header h3 a:hover {
+  color: #4a90e2;
+}
+
+.application-company {
+  color: #666;
+  margin-top: 0.5rem;
+}
+
+.application-details {
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.application-details p {
+  margin-bottom: 0.5rem;
+}
+
+.application-cover-letter,
+.application-notes {
+  margin-top: 1rem;
+  padding: 1rem;
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+.application-cover-letter p,
+.application-notes p {
+  margin-top: 0.5rem;
+  white-space: pre-wrap;
+}
+
+.btn-sm {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+}
+
+@media (max-width: 768px) {
+  .application-header {
+    flex-direction: column;
+  }
+}
+
